@@ -15,6 +15,23 @@ __pycache__/
 # Agentic AI: rough venue sketches used while drawing the floor plan.
 /agentic-ai/venue/sketch_rot*.png
 
+# Agentic AI: draft media, video renders, and storyboards
+/agentic-ai/drafts/
+
+# Temporary Office lock files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+
+# Python virtual environments & scratch crops
+.venv/
+env/
+*_crop.png
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
 # Hackathon: workshop submissions and machine-specific connection details.
 /hackathon/workshop/.data/
 /hackathon/output/session-config.json
