@@ -14,13 +14,13 @@ Slides and materials from workshops run with GDG on Campus Universiti Malaya. Ea
 
 ```
 index.html            landing page with a card for each workshop
-agentic-ai/           decks, role-play cards, setup guide, venue plan
+agentic-ai/           decks, role-play cards, setup guides, UM Spec bot, downloads, venue plan
 hackathon/            slides, live idea-challenge server, build scripts
 agentic-hardware/     gesture-lamp demo, slides, wiring, guides
 .github/workflows/    publishes the slides to GitHub Pages
 ```
 
-Each workshop folder keeps its own `index.html` (the page its address opens), an `assets/` folder and a `README.md`.
+Each workshop folder keeps its own `index.html` (the page its address opens), an `assets/` folder and a `README.md`. See [`agentic-ai/README.md`](agentic-ai/README.md), [`hackathon/README.md`](hackathon/README.md) and [`agentic-hardware/README.md`](agentic-hardware/README.md).
 
 ## Add a new workshop
 
