@@ -26,7 +26,7 @@ It runs free on Google Apps Script. There's no server to rent and nothing to ins
 
 ## What you need
 
-- **UM Spec**, with **Google Drive** connected and synced at least once. **Google Calendar** (**Dates → Analyse dates**) is optional: connect it if you want deadlines.
+- **UM Spec 2.2.0**, installed from [`umspec-beta.zip`](../downloads/umspec-beta.zip) (unzip it, then follow the install steps in its `README.md`), with **Google Drive** connected and synced at least once. On SPeCTRUM, click the round UM Spec logo and choose **Set up and sync**: one click connects Drive and Calendar and runs the first sync. **Google Calendar** is optional: you only need it for deadlines.
 - **Telegram** on your phone or computer.
 - A **Gemini API key** from [Google AI Studio](https://aistudio.google.com/app/apikey). The workshop setup guide shows how to get one.
 - The same Google account for UM Spec and for Apps Script.
@@ -99,7 +99,7 @@ Typing `/` shows every command. Anything else you type goes to the agent:
 
 ## Good to know
 
-- **It's only as fresh as your last UM Spec sync.** UM Spec syncs while SPeCTRUM is open in Chrome, so open SPeCTRUM now and then.
+- **It's only as fresh as your last UM Spec sync.** UM Spec checks for new files and dates when you open SPeCTRUM in Chrome, and Drive updates carry on after you leave the page, so open SPeCTRUM now and then.
 - **Submission status isn't shown.** The calendar holds the dates, but not whether you've submitted, so check SPeCTRUM before you relax.
 - **Speed:** a typical answer takes 5 to 15 seconds. Each question is 2 or 3 round trips to Gemini (choose a tool, read the result, answer), and Apps Script needs a second or two to start. To see where the time went, open **Executions**, click a `doPost` run, and read the `Answered in … ms: gemini …, find_files …` line.
 - **Big files:** anything over 45 MB, and Google Docs such as *Links*, come as a Drive link instead of a file.
