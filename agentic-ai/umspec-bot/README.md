@@ -26,7 +26,7 @@ It runs free on Google Apps Script. There's no server to rent and nothing to ins
 
 ## What you need
 
-- **UM Spec 2.2.0**, installed from [`umspec-beta.zip`](../downloads/umspec-beta.zip) (unzip it, then follow the install steps in its `README.md`), with **Google Drive** connected and synced at least once. On SPeCTRUM, click the round UM Spec logo and choose **Set up and sync**: one click connects Drive and Calendar and runs the first sync. **Google Calendar** is optional: you only need it for deadlines.
+- **UM Spec 2.2.0**, installed from [`umspec-beta.zip`](../downloads/umspec-beta.zip) (unzip it, then follow the install steps in its `README.md`), with **Google Drive** connected and synced at least once. On SPeCTRUM, click the round UM Spec logo and choose **Set up and sync**: one click connects Drive and Calendar and runs the first sync. If Google says **"Google hasn't verified this app"**, click **Advanced → Go to UmSpec (unsafe)**: UM Spec is still waiting for Google's review. **Google Calendar** is optional: you only need it for deadlines.
 - **Telegram** on your phone or computer.
 - A **Gemini API key** from [Google AI Studio](https://aistudio.google.com/app/apikey). The workshop setup guide shows how to get one.
 - The same Google account for UM Spec and for Apps Script.
@@ -115,6 +115,7 @@ Typing `/` shows every command. Anything else you type goes to the agent:
 | The Execution log says "wrong or missing secret" | Expected if you clicked **Run** with `doPost` selected. That isn't a Telegram message. Test by messaging the bot instead. |
 | "Too Many Requests: retry after …" in `setup` | Usually a problem on Telegram's side, not in your setup. Since 23 Nov 2026, [many new bots get this on every call](https://github.com/tdlib/telegram-bot-api/issues/1105). A new token or another new bot does not help, and **do not revoke the token of a bot that works**: it can get stuck too. The current `Code.gs` finishes the rest and keeps trying by itself every 5 minutes or so. |
 | "Missing Script Property …" | Add the property it names under Project Settings, then try again. |
+| "Google hasn't verified this app" when connecting UM Spec | Expected for now. Click **Advanced → Go to UmSpec (unsafe)** and allow access. UM Spec can only change the Drive files and the calendar it creates. |
 | "No files found in the UM Spec Drive folder" | In UM Spec, connect Google Drive and run a sync. Use the same Google account as Apps Script. |
 | "Google Calendar is not connected" | This is optional and only affects deadlines. To add it, connect Google Calendar in UM Spec and run **Dates → Analyse dates**. |
 | It answers with old information | Open SPeCTRUM in Chrome so UM Spec syncs, then wait up to 10 minutes. |
