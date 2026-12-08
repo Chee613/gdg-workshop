@@ -26,13 +26,29 @@ jobs:
       # Publish only the landing page and the workshop slides, not build tools or server code.
       - name: Assemble site
         run: |
-          mkdir -p _site/hackathon
+          mkdir -p _site/rezero-hackathon-masterclass
           cp index.html .nojekyll _site/
-          cp -r agentic-ai agentic-hardware _site/
-          cp hackathon/index.html _site/hackathon/
+          cp -r beyond-the-prompt let-him-cook agentic-hardware _site/
+          cp rezero-hackathon-masterclass/index.html _site/rezero-hackathon-masterclass/
           rsync -a --exclude '*.pptx' --exclude 'session/' --exclude 'session-config.json' \
-            hackathon/output/ _site/hackathon/output/
-          rm -rf _site/agentic-ai/venue
+            rezero-hackathon-masterclass/output/ _site/rezero-hackathon-masterclass/output/
+          rm -rf _site/beyond-the-prompt/venue _site/let-him-cook/venue
+
+      # The agentic-ai and hackathon folders were renamed. Small redirect pages keep the old addresses working.
+      - name: Redirect old addresses
+        run: |
+          redirect() {
+            mkdir -p "$(dirname "$1")"
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s"><a href="%s">Moved here</a>\n' "$2" "$2" "$2" > "$1"
+          }
+          redirect _site/agentic-ai/index.html ../let-him-cook/
+          redirect _site/agentic-ai/intro.html ../let-him-cook/intro.html
+          redirect _site/agentic-ai/roleplay-cards.html ../let-him-cook/roleplay-cards.html
+          cp let-him-cook/roleplay-cards.pdf _site/agentic-ai/
+          mkdir -p _site/agentic-ai/downloads
+          cp let-him-cook/downloads/umspec-beta.zip _site/agentic-ai/downloads/
+          redirect _site/hackathon/index.html ../rezero-hackathon-masterclass/
+          redirect _site/hackathon/output/Hackathon-Tips.html ../../rezero-hackathon-masterclass/output/Hackathon-Tips.html
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

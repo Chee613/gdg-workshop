@@ -12,11 +12,12 @@ __pycache__/
 # Local editor and agent settings.
 /.claude/
 
-# Agentic AI: rough venue sketches used while drawing the floor plan.
-/agentic-ai/venue/sketch_rot*.png
+# Agentic AI decks: rough venue sketches used while drawing the floor plan.
+/let-him-cook/venue/sketch_rot*.png
 
-# Agentic AI: draft media, video renders, and storyboards
-/agentic-ai/drafts/
+# Agentic AI decks: draft media, video renders, and storyboards
+/let-him-cook/drafts/
+/beyond-the-prompt/drafts/
 
 # Temporary Office lock files
 ~$*.docx
@@ -33,31 +34,34 @@ env/
 Thumbs.db
 
 # Hackathon: workshop submissions and machine-specific connection details.
-/hackathon/workshop/.data/
-/hackathon/output/session-config.json
+/rezero-hackathon-masterclass/workshop/.data/
+/rezero-hackathon-masterclass/output/session-config.json
 
 # Hackathon build folder: keep the authoring and test sources; omit experiments and captures.
-/hackathon/build/*
-!/hackathon/build/source-art/
-!/hackathon/build/package.json
-!/hackathon/build/package-lock.json
-!/hackathon/build/rearrange-deck.py
-!/hackathon/build/build-html.mjs
-!/hackathon/build/bundle-motion.mjs
-!/hackathon/build/challenge-slide.js
-!/hackathon/build/galleries.js
-!/hackathon/build/countdown.js
-!/hackathon/build/photos.json
-!/hackathon/build/ai-logo-sources.json
-!/hackathon/build/deck-spec.json
-!/hackathon/build/verify-html.mjs
-!/hackathon/build/verify-countdown.mjs
-!/hackathon/build/verify-cover-loop.mjs
-!/hackathon/build/cover-lounge-art.md
-!/hackathon/build/verify-workshop.mjs
-!/hackathon/build/verify-hosting.py
-!/hackathon/build/workshop-fixture.py
-!/hackathon/build/judging-fixture.py
-!/hackathon/build/verify-judging-ui.mjs
-!/hackathon/build/verify-share.mjs
-!/hackathon/build/prepare-assets.py
+/rezero-hackathon-masterclass/build/*
+!/rezero-hackathon-masterclass/build/source-art/
+!/rezero-hackathon-masterclass/build/package.json
+!/rezero-hackathon-masterclass/build/package-lock.json
+!/rezero-hackathon-masterclass/build/rearrange-deck.py
+!/rezero-hackathon-masterclass/build/build-html.mjs
+!/rezero-hackathon-masterclass/build/bundle-motion.mjs
+!/rezero-hackathon-masterclass/build/challenge-slide.js
+!/rezero-hackathon-masterclass/build/galleries.js
+!/rezero-hackathon-masterclass/build/countdown.js
+!/rezero-hackathon-masterclass/build/photos.json
+!/rezero-hackathon-masterclass/build/ai-logo-sources.json
+!/rezero-hackathon-masterclass/build/deck-spec.json
+!/rezero-hackathon-masterclass/build/verify-html.mjs
+!/rezero-hackathon-masterclass/build/verify-countdown.mjs
+!/rezero-hackathon-masterclass/build/verify-cover-loop.mjs
+!/rezero-hackathon-masterclass/build/cover-lounge-art.md
+!/rezero-hackathon-masterclass/build/verify-workshop.mjs
+!/rezero-hackathon-masterclass/build/verify-hosting.py
+!/rezero-hackathon-masterclass/build/workshop-fixture.py
+!/rezero-hackathon-masterclass/build/judging-fixture.py
+!/rezero-hackathon-masterclass/build/verify-judging-ui.mjs
+!/rezero-hackathon-masterclass/build/verify-share.mjs
+!/rezero-hackathon-masterclass/build/prepare-assets.py
+
+# Raka's keynote video (2 GB, over GitHub's 100 MB limit). Keep it locally for presenting; the slide falls back to Google Drive.
+/beyond-the-prompt/assets/mind-behind-agents/assets/raka-video.mp4

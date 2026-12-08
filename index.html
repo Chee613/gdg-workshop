@@ -143,7 +143,8 @@
     opacity: 0.14;
     background: radial-gradient(circle at 25% 45%, var(--accent, var(--blue)), transparent 55%);
   }
-  .slide.ai { --accent: var(--blue); }
+  .slide.btp { --accent: var(--blue); }
+  .slide.ai { --accent: #f97316; }
   .slide.hack { --accent: var(--green); }
   .slide.hw { --accent: var(--yellow); }
 
@@ -188,6 +189,10 @@
     transition: transform 0.4s ease;
   }
   .slide.hw .cover img { object-position: center 42%; }
+  /* Event posters: show the whole poster over a blurred copy of itself */
+  .cover.poster img { object-fit: contain; }
+  .cover.poster img.backdrop { object-fit: cover; filter: blur(22px) brightness(0.5) saturate(1.2); transform: scale(1.2); }
+  .cover.poster:hover img.backdrop { transform: scale(1.2); }
   .cover:hover img { transform: scale(1.02); }
 
   /* Module Details Column */
@@ -339,6 +344,9 @@
   .scroll-hint.hidden { opacity: 0; }
 
   /* Responsive Layout */
+  @media (max-width: 1280px) {
+    .brand span { display: none; }
+  }
   @media (min-width: 961px) {
     .module { height: 394px; }
   }
@@ -369,59 +377,84 @@
     <span>GDG on Campus UM · Use ↑ / ↓ or scroll</span>
   </a>
   <nav class="topnav" aria-label="Workshops">
-    <button type="button" class="active" data-jump="0">01 Agentic AI</button>
-    <button type="button" data-jump="1">02 Hackathon</button>
-    <button type="button" data-jump="2">03 Hardware</button>
+    <button type="button" class="active" data-jump="0">01 Beyond the Prompt</button>
+    <button type="button" data-jump="1">02 Let Him Cook</button>
+    <button type="button" data-jump="2">03 Hackathon</button>
+    <button type="button" data-jump="3">04 Hardware</button>
   </nav>
   <div class="topbar-right">
-    <span class="counter" id="counter">01 / 03</span>
+    <span class="counter" id="counter">01 / 04</span>
     <a class="gh-link" href="https://github.com/Chee613/gdg-workshop" target="_blank" rel="noopener">GitHub</a>
   </div>
 </header>
 
 <main class="slider" id="slider">
-  <section class="slide ai active" id="slide-1" data-index="0" aria-label="Agentic AI Workshop">
+  <section class="slide btp active" id="slide-1" data-index="0" aria-label="Beyond the Prompt: Build Your AI Agent Workshop">
     <article class="module">
-      <a class="cover" href="agentic-ai/">
-        <img src="agentic-ai/assets/intro/01-cover.webp" alt="Agentic AI Workshop cover">
+      <a class="cover poster" href="beyond-the-prompt/">
+        <img class="backdrop" src="beyond-the-prompt/assets/poster.webp" alt="">
+        <img src="beyond-the-prompt/assets/poster.webp" alt="Beyond the Prompt: Build Your AI Agent Workshop poster">
       </a>
       <div class="body">
         <div class="meta-row">
-          <span class="tag">Nov 2026 · Agentic AI</span>
-          <span class="step-num">01 / 03</span>
+          <span class="tag">Dec 2026 · Industry sharing</span>
+          <span class="step-num">01 / 04</span>
         </div>
-        <h2>Agentic AI Workshop</h2>
-        <p class="desc">From AI agent concepts to building with Google ADK.</p>
+        <h2>Beyond the Prompt: Build Your AI Agent Workshop</h2>
+        <p class="desc">Go past prompting: build an AI agent with Google ADK, with an industry talk from Oloud.id.</p>
         <ul class="links">
-          <li><a class="primary" href="agentic-ai/">Full deck</a></li>
-          <li><a href="agentic-ai/intro.html">Intro only</a></li>
-          <li><a href="agentic-ai/roleplay-cards.html">Role-play cards</a></li>
+          <li><a class="primary" href="beyond-the-prompt/">Full deck</a></li>
+          <li><a href="beyond-the-prompt/intro.html">Intro only</a></li>
+          <li><a href="beyond-the-prompt/roleplay-cards.html">Role-play cards</a></li>
         </ul>
       </div>
     </article>
   </section>
 
-  <section class="slide hack" id="slide-2" data-index="1" aria-label="Hackathon Masterclass">
+  <section class="slide ai" id="slide-2" data-index="1" aria-label="Let Him Cook: From Chatbot to AI Agent Workshop">
     <article class="module">
-      <a class="cover" href="hackathon/">
-        <img src="hackathon/output/assets/cover-lounge-environment.png" alt="Hackathon Masterclass cover">
+      <a class="cover poster" href="let-him-cook/">
+        <img class="backdrop" src="let-him-cook/assets/poster.webp" alt="">
+        <img src="let-him-cook/assets/poster.webp" alt="Let Him Cook: From Chatbot to AI Agent Workshop poster">
+      </a>
+      <div class="body">
+        <div class="meta-row">
+          <span class="tag">Nov 2026 · GDGoC UM × REC</span>
+          <span class="step-num">02 / 04</span>
+        </div>
+        <h2>Let Him Cook: From Chatbot to AI Agent Workshop</h2>
+        <p class="desc">From AI agent concepts to building with Google ADK.</p>
+        <ul class="links">
+          <li><a class="primary" href="let-him-cook/">Full deck</a></li>
+          <li><a href="let-him-cook/intro.html">Intro only</a></li>
+          <li><a href="let-him-cook/roleplay-cards.html">Role-play cards</a></li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="slide hack" id="slide-3" data-index="2" aria-label="ReZero Series: Hackathon Masterclass &amp; Project Sharing">
+    <article class="module">
+      <a class="cover poster" href="rezero-hackathon-masterclass/">
+        <img class="backdrop" src="rezero-hackathon-masterclass/output/assets/poster.webp" alt="">
+        <img src="rezero-hackathon-masterclass/output/assets/poster.webp" alt="ReZero Series: Hackathon Masterclass &amp; Project Sharing poster">
       </a>
       <div class="body">
         <div class="meta-row">
           <span class="tag">Oct 2026 · Re:Zero Series</span>
-          <span class="step-num">02 / 03</span>
+          <span class="step-num">03 / 04</span>
         </div>
-        <h2>Hackathon Masterclass</h2>
+        <h2>ReZero Series: Hackathon Masterclass &amp; Project Sharing</h2>
         <p class="desc">Ideate, build, and pitch with a live challenge board.</p>
         <ul class="links">
-          <li><a class="primary" href="hackathon/">Slides</a></li>
+          <li><a class="primary" href="rezero-hackathon-masterclass/">Slides</a></li>
           <li><a href="https://gdg-on-top.up.railway.app/board">Live board</a></li>
         </ul>
       </div>
     </article>
   </section>
 
-  <section class="slide hw" id="slide-3" data-index="2" aria-label="Gesture Lamp &amp; AI Hardware">
+  <section class="slide hw" id="slide-4" data-index="3" aria-label="Gesture Lamp &amp; AI Hardware">
     <article class="module">
       <a class="cover" href="agentic-hardware/">
         <img src="agentic-hardware/assets/gesture-lamp-diorama.png" alt="Gesture Lamp &amp; AI Hardware cover">
@@ -429,7 +462,7 @@
       <div class="body">
         <div class="meta-row">
           <span class="tag">Sep 2026 · GDGoC UM × REC</span>
-          <span class="step-num">03 / 03</span>
+          <span class="step-num">04 / 04</span>
         </div>
         <h2>Gesture Lamp &amp; AI Hardware</h2>
         <p class="desc">Control an ESP32 lamp with browser hand gestures.</p>
@@ -445,9 +478,10 @@
 </main>
 
 <aside class="rail" aria-label="Slide indicators">
-  <button type="button" class="dot active" data-jump="0" aria-label="Go to Agentic AI Workshop" title="Nov 2026 · Agentic AI Workshop"></button>
-  <button type="button" class="dot" data-jump="1" aria-label="Go to Hackathon Masterclass" title="Oct 2026 · Hackathon Masterclass"></button>
-  <button type="button" class="dot" data-jump="2" aria-label="Go to Gesture Lamp &amp; AI Hardware" title="Sep 2026 · Gesture Lamp &amp; AI Hardware"></button>
+  <button type="button" class="dot active" data-jump="0" aria-label="Go to Beyond the Prompt" title="Dec 2026 · Beyond the Prompt"></button>
+  <button type="button" class="dot" data-jump="1" aria-label="Go to Let Him Cook" title="Nov 2026 · Let Him Cook"></button>
+  <button type="button" class="dot" data-jump="2" aria-label="Go to ReZero Series: Hackathon Masterclass" title="Oct 2026 · ReZero Series: Hackathon Masterclass"></button>
+  <button type="button" class="dot" data-jump="3" aria-label="Go to Gesture Lamp &amp; AI Hardware" title="Sep 2026 · Gesture Lamp &amp; AI Hardware"></button>
 </aside>
 
 <div class="controls" aria-label="Slide navigation">
