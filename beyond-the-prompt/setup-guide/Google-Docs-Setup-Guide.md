@@ -1,6 +1,6 @@
-# Agentic AI Workshop — Participant Setup Guide
+# Beyond the Prompt — Participant Setup Guide
 
-**GDG on Campus Universiti Malaya × Robotics Engineering Club | "Let Him Cook"**
+**GDG on Campus Universiti Malaya | "Beyond the Prompt: Build Your AI Agent Workshop" · 10 December 2026**
 
 Get your laptop ready to build and run your personal productivity agent with **Google ADK** and **Gemini**. Total setup time is about **10 minutes**.
 
@@ -162,4 +162,4 @@ When you see **`ADK Web Server started at http://localhost:8000`**, your agent i
 
 ---
 
-**You are all set!** Bring your laptop and charger to the workshop and get ready to **Let Him Cook**!
+**You are all set!** Bring your laptop and charger to the workshop and get ready to **build your own AI agent**!

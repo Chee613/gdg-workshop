@@ -1,6 +1,6 @@
-# Agentic AI Workshop — Participant Setup Guide
+# Beyond the Prompt — Participant Setup Guide
 
-**GDG on Campus Universiti Malaya × Robotics Engineering Club | "Let Him Cook"**
+**GDG on Campus Universiti Malaya | "Beyond the Prompt: Build Your AI Agent Workshop" · 10 December 2026**
 
 Get your laptop ready in ~10 minutes to run your own personal productivity agent with **Google ADK** and **Gemini**. All download and setup links below are direct.
 
@@ -83,7 +83,7 @@ Download directly: [VS Code for Windows (x64 User Installer)](https://code.visua
 1. Open the [Google AI Studio API Key Console](https://aistudio.google.com/app/apikey) directly (sign in with your personal `@gmail.com`).
 2. Click **+ Create API key**.
 3. In the project dropdown, select **`+ Create project`**, type a project name (e.g. `agentic-ai-workshop`), and click **`Create project`**.
-4. In the next popup, name your key (e.g. `Let Him Cook`), confirm the project is selected, and click **`Create key`**.
+4. In the next popup, name your key (e.g. `Beyond the Prompt`), confirm the project is selected, and click **`Create key`**.
 5. When the **API key details** modal appears, click **`Copy key`** and save it. (Never share or publicly commit your API key!).
 6. 🎁 **Claim Your Gemini Plus Subscription:** Follow the visual Canva guide at **[How to Redeem Gemini Plus Subscription](https://canva.link/rfqh4rvnmxlw7zt)** (or check the **Gemini Plus Redemption Guide** tab on the left) to activate your complimentary Google One AI Premium / Gemini Plus perks!
 
