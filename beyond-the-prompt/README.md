@@ -9,6 +9,7 @@ GDG on Campus Universiti Malaya, 10 December 2026 (BK2, Block A, FCSIT). A copy 
 | `index.html` | Full deck, Parts 1–3 (plus speaker intro, Slido Q&A, UM Spec Bot demo, and closing feedback QR). Use ← and → to step through (`N` for notes, `F` for full screen). |
 | `intro.html` | Part 1 on its own: what an AI agent is |
 | `roleplay-cards.html` / `.pdf` | "Be the agent" role-play cards to print |
+| `Part1-Presenter-Script.md` | Click-by-click presenter script for Part 1, with audience questions, real examples and a timing plan |
 | [`setup-guide/`](setup-guide/) | Participant setup guides (`Workshop-Setup-Guide.md`/`.docx`, `Antigravity-Setup-Guide.md`, `Gemini-Plus-Redemption-Guide.md`, `Google-Docs-Setup-Guide.md`) and annotated screenshots (`images/`) |
 | [`umspec-bot/`](umspec-bot/README.md) | UM Spec Telegram Bot on Google Apps Script (`Code.gs`, `appsscript.json`, and tests in `test/bot.test.cjs`) |
 | `downloads/` | Participant extension bundle (`umspec-beta.zip`) |
